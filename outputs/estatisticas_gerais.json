@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "linhas_raw": 12575,
+    "linhas_v1": 11362,
+    "linhas_v2": 11306,
+    "linhas_final": 11306,
+    "colunas": 20,
+    "periodo_inicio": "2022-01-01",
+    "periodo_fim": "2025-01-18"
+  },
+  "receita": {
+    "media": 128.25,
+    "mediana": 108.5,
+    "desvio_padrao": 92.81,
+    "total": 1450038.5,
+    "minimo": 5.0,
+    "maximo": 395.0,
+    "p25": 51.0,
+    "p75": 190.0,
+    "p90": 268.0
+  },
+  "segmentos": {
+    "Ouro": 25
+  },
+  "nota_coluna_regiao": "SIMULADA artificialmente — não veio do dataset original"
+}
